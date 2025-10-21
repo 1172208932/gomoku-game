@@ -1,0 +1,55 @@
+
+shootingst.png
+size: 2048,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BGRW0001
+  rotate: false
+  xy: 1, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1
+BGRW0002
+  rotate: false
+  xy: 232, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1
+BGRW0003
+  rotate: false
+  xy: 463, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1
+BGRW0004
+  rotate: false
+  xy: 694, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1
+BGRW0005
+  rotate: false
+  xy: 925, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1
+BGRW0006
+  rotate: false
+  xy: 1156, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1
+BGRW0007
+  rotate: false
+  xy: 1387, 1
+  size: 230, 50
+  orig: 230, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,9 @@
+{
+  "__type__": "cc.ParticleAsset",
+  "_name": "line_particle",
+  "_objFlags": 0,
+  "_native": ".plist",
+  "spriteFrame": {
+    "__uuid__": "05f1c877-24ca-4b81-ab1a-ddfd3b4006c1"
+  }
+}

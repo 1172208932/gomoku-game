@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ho-red",
+    "texture": "b8f883c6-bf9b-413b-94a6-a4eecc221d14",
+    "atlas": "",
+    "rect": [
+      9,
+      9,
+      117,
+      117
+    ],
+    "offset": [
+      -0.5,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

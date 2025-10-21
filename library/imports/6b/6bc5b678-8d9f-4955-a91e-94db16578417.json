@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chessbg",
+    "texture": "d242657b-cf71-4194-b1cb-236fc3b4d05d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      706,
+      706
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      706,
+      706
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

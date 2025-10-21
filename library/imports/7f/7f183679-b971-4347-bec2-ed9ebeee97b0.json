@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dz-red",
+    "texture": "b946ef94-b0cc-4740-9940-993c949390e0",
+    "atlas": "",
+    "rect": [
+      1,
+      3,
+      162,
+      135
+    ],
+    "offset": [
+      0,
+      -1.5
+    ],
+    "originalSize": [
+      164,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

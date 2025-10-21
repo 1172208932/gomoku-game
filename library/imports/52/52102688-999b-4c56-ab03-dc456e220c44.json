@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shootingst",
+    "texture": "5a037bd0-905e-4a90-b2d5-d68e7ab44279",
+    "atlas": "",
+    "rect": [
+      21,
+      5,
+      1592,
+      44
+    ],
+    "offset": [
+      -207,
+      5
+    ],
+    "originalSize": [
+      2048,
+      64
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

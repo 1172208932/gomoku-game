@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hx-orange",
+    "texture": "5ed56103-c9bc-40ec-9c65-6e853e58ccf3",
+    "atlas": "",
+    "rect": [
+      16,
+      15,
+      104,
+      105
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "fonthong",
+    "texture": "72edfe5a-a73a-49dd-9fda-a6019fa6e274",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      556,
+      63
+    ],
+    "offset": [
+      -2,
+      0.5
+    ],
+    "originalSize": [
+      560,
+      64
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

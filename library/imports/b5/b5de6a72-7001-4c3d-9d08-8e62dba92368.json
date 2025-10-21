@@ -1,0 +1,130 @@
+{
+  "__type__": "cc.LabelAtlas",
+  "_name": "fontzi",
+  "_objFlags": 0,
+  "_native": "",
+  "fntDataStr": "",
+  "spriteFrame": {
+    "__uuid__": "830e406f-03e9-483e-98bf-f23c877b1548"
+  },
+  "fontSize": 56.32,
+  "_fntConfig": {
+    "commonHeight": 64,
+    "fontSize": 56,
+    "atlasName": "fontzi",
+    "fontDefDictionary": {
+      "48": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "49": {
+        "rect": {
+          "x": 56,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "50": {
+        "rect": {
+          "x": 112,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "51": {
+        "rect": {
+          "x": 168,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "52": {
+        "rect": {
+          "x": 224,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "53": {
+        "rect": {
+          "x": 280,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "54": {
+        "rect": {
+          "x": 336,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "55": {
+        "rect": {
+          "x": 392,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "56": {
+        "rect": {
+          "x": 448,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      },
+      "57": {
+        "rect": {
+          "x": 504,
+          "y": 0,
+          "width": 56,
+          "height": 64
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 56
+      }
+    },
+    "kerningDict": {}
+  },
+  "_fontDefDictionary": null
+}

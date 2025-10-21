@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "o-green",
+    "texture": "354f5d6e-1d89-4314-8642-08fa8c4c766a",
+    "atlas": "",
+    "rect": [
+      1,
+      1,
+      324,
+      46
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      326,
+      48
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

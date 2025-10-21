@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bgstar",
+    "texture": "745a6ce2-c2c2-42f8-b677-c9b285d9faaa",
+    "atlas": "",
+    "rect": [
+      3,
+      3,
+      10,
+      9
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      16,
+      16
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

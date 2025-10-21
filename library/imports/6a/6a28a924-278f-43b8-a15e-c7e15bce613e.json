@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "mic-open",
+    "texture": "ace83ace-b1ad-46b6-8bca-6d3663cca1bd",
+    "atlas": "",
+    "rect": [
+      8,
+      5,
+      26,
+      34
+    ],
+    "offset": [
+      -1,
+      0
+    ],
+    "originalSize": [
+      44,
+      44
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

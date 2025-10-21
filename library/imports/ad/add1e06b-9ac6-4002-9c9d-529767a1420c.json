@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "msg",
+    "texture": "2a61bc06-3779-4c9c-a2da-6281f4d1766f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      199,
+      57
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      199,
+      57
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

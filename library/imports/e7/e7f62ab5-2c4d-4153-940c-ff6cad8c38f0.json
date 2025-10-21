@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dz-blue",
+    "texture": "68e2fee9-c39f-4554-9cb2-01f4b1c32313",
+    "atlas": "",
+    "rect": [
+      0,
+      7,
+      164,
+      126
+    ],
+    "offset": [
+      0,
+      -1
+    ],
+    "originalSize": [
+      164,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

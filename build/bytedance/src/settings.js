@@ -1,0 +1,1 @@
+window._CCSettings={platform:"bytedance",groupList:["default"],collisionMatrix:[[true]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:"db://assets/Scene/index.fire",orientation:"",server:"",jsList:[],bundleVers:{internal:"18db7",resources:"31dd8",main:"5a4b6"}};

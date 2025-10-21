@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "fontzi",
+    "texture": "78c7af79-fc0b-42de-b838-83853039e04b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      556,
+      63
+    ],
+    "offset": [
+      -2,
+      0.5
+    ],
+    "originalSize": [
+      560,
+      64
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

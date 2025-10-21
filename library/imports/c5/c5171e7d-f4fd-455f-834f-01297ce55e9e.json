@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ho-green",
+    "texture": "00b8f6aa-0907-4e08-b7fd-d32356c07a74",
+    "atlas": "",
+    "rect": [
+      9,
+      9,
+      117,
+      117
+    ],
+    "offset": [
+      -0.5,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

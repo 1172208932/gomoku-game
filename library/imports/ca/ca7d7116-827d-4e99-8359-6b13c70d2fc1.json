@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dz-yellow",
+    "texture": "72d3a650-7785-420b-bee5-aa1a001539f0",
+    "atlas": "",
+    "rect": [
+      0,
+      7,
+      164,
+      126
+    ],
+    "offset": [
+      0,
+      -1
+    ],
+    "originalSize": [
+      164,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

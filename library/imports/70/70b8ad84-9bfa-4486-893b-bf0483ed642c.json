@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "backmask",
+    "texture": "3ea4ca9e-db2b-49b8-81c2-fbf145a7bbda",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      600,
+      410
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      600,
+      411
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

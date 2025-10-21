@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ho-yellow",
+    "texture": "a5dde341-be9b-43b6-a223-d18bec03d8f8",
+    "atlas": "",
+    "rect": [
+      9,
+      9,
+      117,
+      117
+    ],
+    "offset": [
+      -0.5,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

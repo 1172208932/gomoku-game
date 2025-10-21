@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dz-green",
+    "texture": "84dbdae9-2d43-4055-bd5d-e39e2f5ec568",
+    "atlas": "",
+    "rect": [
+      0,
+      7,
+      164,
+      126
+    ],
+    "offset": [
+      0,
+      -1
+    ],
+    "originalSize": [
+      164,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

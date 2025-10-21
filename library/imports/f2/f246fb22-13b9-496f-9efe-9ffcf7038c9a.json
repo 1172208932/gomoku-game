@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dz-orange",
+    "texture": "1e12de1c-8038-4919-9c59-0260741623f3",
+    "atlas": "",
+    "rect": [
+      0,
+      3,
+      163,
+      135
+    ],
+    "offset": [
+      -0.5,
+      -1.5
+    ],
+    "originalSize": [
+      164,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

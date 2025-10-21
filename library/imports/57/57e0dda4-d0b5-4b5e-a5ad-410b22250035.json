@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ho-blue",
+    "texture": "4a3c41ba-559f-4c3b-b60a-64edc13f964b",
+    "atlas": "",
+    "rect": [
+      9,
+      9,
+      117,
+      117
+    ],
+    "offset": [
+      -0.5,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

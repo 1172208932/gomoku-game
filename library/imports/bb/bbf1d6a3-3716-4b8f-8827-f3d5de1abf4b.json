@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sd-green",
+    "texture": "7e400d20-8900-41c0-88e8-e2c565dbe67b",
+    "atlas": "",
+    "rect": [
+      20,
+      22,
+      91,
+      30
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      131,
+      74
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

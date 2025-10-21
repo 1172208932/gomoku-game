@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "count_particle3",
+    "texture": "486623e2-cc4f-410b-9a22-7822abf8ef6d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      144,
+      139
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      144,
+      139
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

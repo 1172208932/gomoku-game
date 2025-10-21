@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hx-red",
+    "texture": "9fe4b155-3d15-4b90-b418-a74341508fc2",
+    "atlas": "",
+    "rect": [
+      16,
+      15,
+      104,
+      105
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

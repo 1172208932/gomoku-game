@@ -1,0 +1,1243 @@
+{
+  "projectPath": "D:\\work\\cocos\\fivegame",
+  "actualPlatform": "bytedance",
+  "mtimes": {
+    "774443b3-13f0-4561-a6f8-4230bbcefcd0": {
+      "assetMtime": 1748934206832,
+      "metaMtime": 1748934216400
+    },
+    "002af53b-0a73-423d-943b-887343ce675e": {
+      "assetMtime": 1748934206799,
+      "metaMtime": 1748934216452
+    },
+    "66e33bba-1f8b-49d1-88c0-05ddde3aac98": {
+      "assetMtime": 1748934206799,
+      "metaMtime": 1748934216452
+    },
+    "01af4bda-c6b0-46d4-831d-efb7d33d38a9": {
+      "assetMtime": 1748934206795,
+      "metaMtime": 1748934216362
+    },
+    "70525d02-a55f-4942-a547-6c60116106e2": {
+      "assetMtime": 1748934206795,
+      "metaMtime": 1748934216362
+    },
+    "02b9d360-f4fb-4e1a-bd7e-efba2f0d7594": {
+      "assetMtime": 1748934206804,
+      "metaMtime": 1748934216272
+    },
+    "acfa4a2f-819a-4874-97e7-abf10690dbcf": {
+      "assetMtime": 1748934206804,
+      "metaMtime": 1748934216272
+    },
+    "04da8ab6-3aa7-468f-b17c-98e8cb51f755": {
+      "assetMtime": 1748934206796,
+      "metaMtime": 1748934216333
+    },
+    "d623f7db-d781-4ed5-adf8-f1d73063c75b": {
+      "assetMtime": 1748934206796,
+      "metaMtime": 1748934216333
+    },
+    "05b255de-19b2-4915-afd2-121871abfe96": {
+      "assetMtime": 1748934206800,
+      "metaMtime": 1748934216323
+    },
+    "3b817e7d-b858-4c39-82b1-a98525d5ed0d": {
+      "assetMtime": 1748934206800,
+      "metaMtime": 1748934216323
+    },
+    "05db7e30-2d51-4588-b914-4d3a02932053": {
+      "assetMtime": 1748934206823,
+      "metaMtime": 1748934216399
+    },
+    "f21df81e-ed84-4446-b3be-a559dbeda19a": {
+      "assetMtime": 1748934206823,
+      "metaMtime": 1748934216399
+    },
+    "153cf843-3948-4acd-a65c-096b10bd5968": {
+      "assetMtime": 1748934206825,
+      "metaMtime": 1748934216343
+    },
+    "5ed56103-c9bc-40ec-9c65-6e853e58ccf3": {
+      "assetMtime": 1748934206825,
+      "metaMtime": 1748934216343
+    },
+    "1de7201c-3140-43f9-9d2b-3ed55705e9da": {
+      "assetMtime": 1748934206801,
+      "metaMtime": 1748934216381
+    },
+    "a2712fa7-8e6a-4aeb-8d08-d56642f30a59": {
+      "assetMtime": 1748934206801,
+      "metaMtime": 1748934216381
+    },
+    "228944bc-279b-4438-994d-58392109ef5c": {
+      "assetMtime": 1748934206821,
+      "metaMtime": 1748934216363
+    },
+    "44c38886-4be6-43ff-a242-682cc86fbbaa": {
+      "assetMtime": 1748934206821,
+      "metaMtime": 1748934216363
+    },
+    "3258ed10-944d-45e6-b097-1686ba9abe2d": {
+      "assetMtime": 1748934206828,
+      "metaMtime": 1748934216440
+    },
+    "6d48fad8-14ac-4f52-8284-fd72096517f0": {
+      "assetMtime": 1748934206828,
+      "metaMtime": 1748934216440
+    },
+    "37e6b0d2-668d-4edb-80c0-4384aebe563c": {
+      "assetMtime": 1748934206806,
+      "metaMtime": 1748934216410
+    },
+    "f8041a93-a114-4d07-9df5-97c417232dac": {
+      "assetMtime": 1748934206806,
+      "metaMtime": 1748934216410
+    },
+    "47f86087-064c-4966-9e25-69fe3d65aedc": {
+      "assetMtime": 1748934206827,
+      "metaMtime": 1748934216371
+    },
+    "6e2e8872-4058-4167-979b-05b3cc4e3324": {
+      "assetMtime": 1748934206827,
+      "metaMtime": 1748934216371
+    },
+    "57e0dda4-d0b5-4b5e-a5ad-410b22250035": {
+      "assetMtime": 1748934206818,
+      "metaMtime": 1748934216313
+    },
+    "4a3c41ba-559f-4c3b-b60a-64edc13f964b": {
+      "assetMtime": 1748934206818,
+      "metaMtime": 1748934216313
+    },
+    "61fd0a2b-ddbf-4642-b991-a21ba86f1eee": {
+      "assetMtime": 1748934206805,
+      "metaMtime": 1748934216389
+    },
+    "354f5d6e-1d89-4314-8642-08fa8c4c766a": {
+      "assetMtime": 1748934206805,
+      "metaMtime": 1748934216389
+    },
+    "628c1f55-bf3d-498f-832a-753125f2f302": {
+      "assetMtime": 1748934206802,
+      "metaMtime": 1748934216265
+    },
+    "7b59789c-88df-4d0c-8a48-d5485da3834f": {
+      "assetMtime": 1748934206802,
+      "metaMtime": 1748934216265
+    },
+    "67ff2f22-f1e4-4d7c-b1df-aa56d50cd3dd": {
+      "assetMtime": 1748934206827,
+      "metaMtime": 1748934216380
+    },
+    "310faa29-c30c-4053-b46f-903f4b8d6312": {
+      "assetMtime": 1748934206827,
+      "metaMtime": 1748934216380
+    },
+    "684520f8-379d-492e-9ccc-e89e3dee7762": {
+      "assetMtime": 1748934206798,
+      "metaMtime": 1748934216324
+    },
+    "b8f883c6-bf9b-413b-94a6-a4eecc221d14": {
+      "assetMtime": 1748934206798,
+      "metaMtime": 1748934216324
+    },
+    "7989363a-8e43-4563-b130-93d061ec579b": {
+      "assetMtime": 1748934206807,
+      "metaMtime": 1748934216449
+    },
+    "90a30efa-969c-4abc-841f-964185dcec56": {
+      "assetMtime": 1748934206807,
+      "metaMtime": 1748934216449
+    },
+    "7f183679-b971-4347-bec2-ed9ebeee97b0": {
+      "assetMtime": 1748934206800,
+      "metaMtime": 1748934216304
+    },
+    "b946ef94-b0cc-4740-9940-993c949390e0": {
+      "assetMtime": 1748934206800,
+      "metaMtime": 1748934216304
+    },
+    "8ebf1417-ffc4-474d-b0b0-41b4407ca72e": {
+      "assetMtime": 1748934206815,
+      "metaMtime": 1748934216332
+    },
+    "a5dde341-be9b-43b6-a223-d18bec03d8f8": {
+      "assetMtime": 1748934206815,
+      "metaMtime": 1748934216332
+    },
+    "a0b8521d-d26c-4eda-9d45-ffddaa7e3ef0": {
+      "assetMtime": 1748934206789,
+      "metaMtime": 1748934216342
+    },
+    "e21eee7b-523e-401a-a4ea-de83f544d47f": {
+      "assetMtime": 1748934206789,
+      "metaMtime": 1748934216342
+    },
+    "a4293fa6-051a-4f50-bcc2-7ecae4653989": {
+      "assetMtime": 1748934206790,
+      "metaMtime": 1748934216421
+    },
+    "a3fd198c-de53-4a67-8ee2-b79a54041e61": {
+      "assetMtime": 1748934206790,
+      "metaMtime": 1748934216421
+    },
+    "b8e61dfa-b02e-4a70-b46e-e4b7a148d44b": {
+      "assetMtime": 1748934206788,
+      "metaMtime": 1748934216390
+    },
+    "e6576e67-87f1-431a-af8a-fef34d9070ad": {
+      "assetMtime": 1748934206788,
+      "metaMtime": 1748934216390
+    },
+    "bbf1d6a3-3716-4b8f-8827-f3d5de1abf4b": {
+      "assetMtime": 1748934206813,
+      "metaMtime": 1748934216411
+    },
+    "7e400d20-8900-41c0-88e8-e2c565dbe67b": {
+      "assetMtime": 1748934206813,
+      "metaMtime": 1748934216411
+    },
+    "bd2254e4-be59-44cb-bd5e-b186fb8b9e4b": {
+      "assetMtime": 1748934206808,
+      "metaMtime": 1748934216430
+    },
+    "ef447d9d-36cd-4b4e-b4a8-ced67d88c5d6": {
+      "assetMtime": 1748934206808,
+      "metaMtime": 1748934216430
+    },
+    "c5171e7d-f4fd-455f-834f-01297ce55e9e": {
+      "assetMtime": 1748934206812,
+      "metaMtime": 1748934216314
+    },
+    "00b8f6aa-0907-4e08-b7fd-d32356c07a74": {
+      "assetMtime": 1748934206812,
+      "metaMtime": 1748934216314
+    },
+    "c69596fc-58be-4f19-9dfd-1cce5975b68a": {
+      "assetMtime": 1748934206809,
+      "metaMtime": 1748934216441
+    },
+    "7c3129b5-dd0d-4380-8aef-8be8083809df": {
+      "assetMtime": 1748934206809,
+      "metaMtime": 1748934216441
+    },
+    "ca7d7116-827d-4e99-8359-6b13c70d2fc1": {
+      "assetMtime": 1748934206808,
+      "metaMtime": 1748934216302
+    },
+    "72d3a650-7785-420b-bee5-aa1a001539f0": {
+      "assetMtime": 1748934206808,
+      "metaMtime": 1748934216302
+    },
+    "cc09b285-b342-4667-8e1d-19aa581ac46b": {
+      "assetMtime": 1748934206815,
+      "metaMtime": 1748934216372
+    },
+    "fc264847-f327-438e-bf56-c436429140b1": {
+      "assetMtime": 1748934206815,
+      "metaMtime": 1748934216372
+    },
+    "cd5be7c3-79ce-4f98-92e0-089f5cdf167e": {
+      "assetMtime": 1748934206811,
+      "metaMtime": 1748934216282
+    },
+    "2105cbfd-9ab1-41eb-9e6a-ef4d671bff14": {
+      "assetMtime": 1748934206811,
+      "metaMtime": 1748934216282
+    },
+    "ce347ae1-f607-4488-94bf-32970205faba": {
+      "assetMtime": 1748934206791,
+      "metaMtime": 1748934216402
+    },
+    "18142832-cfec-4ac8-9371-014626c3b153": {
+      "assetMtime": 1748934206791,
+      "metaMtime": 1748934216402
+    },
+    "d1a1b10c-a07c-468a-be23-3f99f563b47f": {
+      "assetMtime": 1748934206824,
+      "metaMtime": 1748934216432
+    },
+    "1208fb86-d773-4fe9-b2b2-a82f27c1913b": {
+      "assetMtime": 1748934206824,
+      "metaMtime": 1748934216432
+    },
+    "d573adde-1110-4462-8306-28f4af95283d": {
+      "assetMtime": 1748934206816,
+      "metaMtime": 1748934216421
+    },
+    "92b90942-6432-4a00-899d-77bbf5e90651": {
+      "assetMtime": 1748934206816,
+      "metaMtime": 1748934216421
+    },
+    "d611b734-a417-4cb2-a9db-ee57f5038d96": {
+      "assetMtime": 1748934206802,
+      "metaMtime": 1748934216353
+    },
+    "9fe4b155-3d15-4b90-b418-a74341508fc2": {
+      "assetMtime": 1748934206802,
+      "metaMtime": 1748934216353
+    },
+    "dd167370-1bbf-4e1c-b57d-5834eb8c9fb8": {
+      "assetMtime": 1748934206790,
+      "metaMtime": 1748934216352
+    },
+    "8e0f2f39-b5eb-4dd2-825b-7c028c7f2e5a": {
+      "assetMtime": 1748934206790,
+      "metaMtime": 1748934216352
+    },
+    "dd74f611-ae4e-43d6-b9a1-0fccd525161e": {
+      "assetMtime": 1748934206796,
+      "metaMtime": 1748934216291
+    },
+    "84dbdae9-2d43-4055-bd5d-e39e2f5ec568": {
+      "assetMtime": 1748934206796,
+      "metaMtime": 1748934216291
+    },
+    "e7f62ab5-2c4d-4153-940c-ff6cad8c38f0": {
+      "assetMtime": 1748934206824,
+      "metaMtime": 1748934216281
+    },
+    "68e2fee9-c39f-4554-9cb2-01f4b1c32313": {
+      "assetMtime": 1748934206824,
+      "metaMtime": 1748934216281
+    },
+    "f246fb22-13b9-496f-9efe-9ffcf7038c9a": {
+      "assetMtime": 1748934206819,
+      "metaMtime": 1748934216292
+    },
+    "1e12de1c-8038-4919-9c59-0260741623f3": {
+      "assetMtime": 1748934206819,
+      "metaMtime": 1748934216292
+    }
+  },
+  "result": {
+    "name": "res",
+    "width": 1024,
+    "height": 1024,
+    "ver": "1.2.1",
+    "uuid": "774443b3-13f0-4561-a6f8-4230bbcefcd0",
+    "maxWidth": 1024,
+    "maxHeight": 1024,
+    "padding": 2,
+    "allowRotation": true,
+    "forceSquared": false,
+    "powerOfTwo": false,
+    "algorithm": "MaxRects",
+    "format": "png",
+    "quality": 80,
+    "contourBleed": true,
+    "paddingBleed": true,
+    "filterUnused": true,
+    "packable": false,
+    "premultiplyAlpha": false,
+    "filterMode": "bilinear",
+    "platformSettings": {},
+    "subMetas": {},
+    "bleed": 1,
+    "atlases": [
+      {
+        "files": [
+          {
+            "name": "common_result_ui_title_sb",
+            "uuid": "02b9d360-f4fb-4e1a-bd7e-efba2f0d7594",
+            "textureUuid": "acfa4a2f-819a-4874-97e7-abf10690dbcf",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_2.png",
+            "trim": {
+              "x": 3,
+              "y": 3,
+              "width": 394,
+              "height": 220,
+              "rotatedWidth": 394,
+              "rotatedHeight": 220
+            },
+            "rawWidth": 420,
+            "rawHeight": 242,
+            "width": 400,
+            "height": 226,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/ac/acfa4a2f-819a-4874-97e7-abf10690dbcf.png",
+            "x": 0,
+            "y": 0,
+            "rotatedWidth": 400,
+            "rotatedHeight": 226
+          },
+          {
+            "name": "x-yellow",
+            "uuid": "002af53b-0a73-423d-943b-887343ce675e",
+            "textureUuid": "66e33bba-1f8b-49d1-88c0-05ddde3aac98",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180421_image_0.png",
+            "trim": {
+              "x": 403,
+              "y": 3,
+              "width": 326,
+              "height": 48,
+              "rotatedWidth": 326,
+              "rotatedHeight": 48
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 332,
+            "height": 54,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/66/66e33bba-1f8b-49d1-88c0-05ddde3aac98.png",
+            "x": 400,
+            "y": 0,
+            "rotatedWidth": 332,
+            "rotatedHeight": 54
+          },
+          {
+            "name": "sd-blue",
+            "uuid": "37e6b0d2-668d-4edb-80c0-4384aebe563c",
+            "textureUuid": "f8041a93-a114-4d07-9df5-97c417232dac",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_10.png",
+            "trim": {
+              "x": 735,
+              "y": 3,
+              "width": 91,
+              "height": 30,
+              "rotatedWidth": 30,
+              "rotatedHeight": 91
+            },
+            "rawWidth": 131,
+            "rawHeight": 74,
+            "width": 97,
+            "height": 36,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/f8/f8041a93-a114-4d07-9df5-97c417232dac.png",
+            "x": 732,
+            "y": 0,
+            "rotated": true,
+            "rotatedWidth": 36,
+            "rotatedHeight": 97
+          },
+          {
+            "name": "o-yellow",
+            "uuid": "05db7e30-2d51-4588-b914-4d3a02932053",
+            "textureUuid": "f21df81e-ed84-4446-b3be-a559dbeda19a",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_5.png",
+            "trim": {
+              "x": 403,
+              "y": 57,
+              "width": 326,
+              "height": 48,
+              "rotatedWidth": 326,
+              "rotatedHeight": 48
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 332,
+            "height": 54,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/f2/f21df81e-ed84-4446-b3be-a559dbeda19a.png",
+            "x": 400,
+            "y": 54,
+            "rotatedWidth": 332,
+            "rotatedHeight": 54
+          },
+          {
+            "name": "sd-orange",
+            "uuid": "a4293fa6-051a-4f50-bcc2-7ecae4653989",
+            "textureUuid": "a3fd198c-de53-4a67-8ee2-b79a54041e61",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_21.png",
+            "trim": {
+              "x": 735,
+              "y": 100,
+              "width": 91,
+              "height": 30,
+              "rotatedWidth": 30,
+              "rotatedHeight": 91
+            },
+            "rawWidth": 131,
+            "rawHeight": 74,
+            "width": 97,
+            "height": 36,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/a3/a3fd198c-de53-4a67-8ee2-b79a54041e61.png",
+            "x": 732,
+            "y": 97,
+            "rotated": true,
+            "rotatedWidth": 36,
+            "rotatedHeight": 97
+          },
+          {
+            "name": "x-green",
+            "uuid": "3258ed10-944d-45e6-b097-1686ba9abe2d",
+            "textureUuid": "6d48fad8-14ac-4f52-8284-fd72096517f0",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_9.png",
+            "trim": {
+              "x": 403,
+              "y": 111,
+              "width": 326,
+              "height": 48,
+              "rotatedWidth": 326,
+              "rotatedHeight": 48
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 332,
+            "height": 54,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/6d/6d48fad8-14ac-4f52-8284-fd72096517f0.png",
+            "x": 400,
+            "y": 108,
+            "rotatedWidth": 332,
+            "rotatedHeight": 54
+          },
+          {
+            "name": "o-blue",
+            "uuid": "67ff2f22-f1e4-4d7c-b1df-aa56d50cd3dd",
+            "textureUuid": "310faa29-c30c-4053-b46f-903f4b8d6312",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_15.png",
+            "trim": {
+              "x": 403,
+              "y": 165,
+              "width": 326,
+              "height": 48,
+              "rotatedWidth": 326,
+              "rotatedHeight": 48
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 332,
+            "height": 54,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/31/310faa29-c30c-4053-b46f-903f4b8d6312.png",
+            "x": 400,
+            "y": 162,
+            "rotatedWidth": 332,
+            "rotatedHeight": 54
+          },
+          {
+            "name": "sd-green",
+            "uuid": "bbf1d6a3-3716-4b8f-8827-f3d5de1abf4b",
+            "textureUuid": "7e400d20-8900-41c0-88e8-e2c565dbe67b",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_23.png",
+            "trim": {
+              "x": 735,
+              "y": 197,
+              "width": 91,
+              "height": 30,
+              "rotatedWidth": 30,
+              "rotatedHeight": 91
+            },
+            "rawWidth": 131,
+            "rawHeight": 74,
+            "width": 97,
+            "height": 36,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/7e/7e400d20-8900-41c0-88e8-e2c565dbe67b.png",
+            "x": 732,
+            "y": 194,
+            "rotated": true,
+            "rotatedWidth": 36,
+            "rotatedHeight": 97
+          },
+          {
+            "name": "o-orange",
+            "uuid": "b8e61dfa-b02e-4a70-b46e-e4b7a148d44b",
+            "textureUuid": "e6576e67-87f1-431a-af8a-fef34d9070ad",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_22.png",
+            "trim": {
+              "x": 403,
+              "y": 219,
+              "width": 326,
+              "height": 48,
+              "rotatedWidth": 326,
+              "rotatedHeight": 48
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 332,
+            "height": 54,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/e6/e6576e67-87f1-431a-af8a-fef34d9070ad.png",
+            "x": 400,
+            "y": 216,
+            "rotatedWidth": 332,
+            "rotatedHeight": 54
+          },
+          {
+            "name": "common_result_ui_title_pj",
+            "uuid": "628c1f55-bf3d-498f-832a-753125f2f302",
+            "textureUuid": "7b59789c-88df-4d0c-8a48-d5485da3834f",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_14.png",
+            "trim": {
+              "x": 3,
+              "y": 229,
+              "width": 394,
+              "height": 220,
+              "rotatedWidth": 394,
+              "rotatedHeight": 220
+            },
+            "rawWidth": 420,
+            "rawHeight": 242,
+            "width": 400,
+            "height": 226,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/7b/7b59789c-88df-4d0c-8a48-d5485da3834f.png",
+            "x": 0,
+            "y": 226,
+            "rotatedWidth": 400,
+            "rotatedHeight": 226
+          },
+          {
+            "name": "x-orange",
+            "uuid": "c69596fc-58be-4f19-9dfd-1cce5975b68a",
+            "textureUuid": "7c3129b5-dd0d-4380-8aef-8be8083809df",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_26.png",
+            "trim": {
+              "x": 403,
+              "y": 273,
+              "width": 326,
+              "height": 48,
+              "rotatedWidth": 326,
+              "rotatedHeight": 48
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 332,
+            "height": 54,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/7c/7c3129b5-dd0d-4380-8aef-8be8083809df.png",
+            "x": 400,
+            "y": 270,
+            "rotatedWidth": 332,
+            "rotatedHeight": 54
+          },
+          {
+            "name": "sd-red",
+            "uuid": "d573adde-1110-4462-8306-28f4af95283d",
+            "textureUuid": "92b90942-6432-4a00-899d-77bbf5e90651",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_32.png",
+            "trim": {
+              "x": 735,
+              "y": 294,
+              "width": 91,
+              "height": 30,
+              "rotatedWidth": 30,
+              "rotatedHeight": 91
+            },
+            "rawWidth": 131,
+            "rawHeight": 74,
+            "width": 97,
+            "height": 36,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/92/92b90942-6432-4a00-899d-77bbf5e90651.png",
+            "x": 732,
+            "y": 291,
+            "rotated": true,
+            "rotatedWidth": 36,
+            "rotatedHeight": 97
+          },
+          {
+            "name": "o-green",
+            "uuid": "61fd0a2b-ddbf-4642-b991-a21ba86f1eee",
+            "textureUuid": "354f5d6e-1d89-4314-8642-08fa8c4c766a",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_13.png",
+            "trim": {
+              "x": 403,
+              "y": 327,
+              "width": 324,
+              "height": 46,
+              "rotatedWidth": 324,
+              "rotatedHeight": 46
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 330,
+            "height": 52,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/35/354f5d6e-1d89-4314-8642-08fa8c4c766a.png",
+            "x": 400,
+            "y": 324,
+            "rotatedWidth": 330,
+            "rotatedHeight": 52
+          },
+          {
+            "name": "x-red",
+            "uuid": "7989363a-8e43-4563-b130-93d061ec579b",
+            "textureUuid": "90a30efa-969c-4abc-841f-964185dcec56",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_17.png",
+            "trim": {
+              "x": 403,
+              "y": 379,
+              "width": 324,
+              "height": 46,
+              "rotatedWidth": 324,
+              "rotatedHeight": 46
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 330,
+            "height": 52,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/90/90a30efa-969c-4abc-841f-964185dcec56.png",
+            "x": 400,
+            "y": 376,
+            "rotatedWidth": 330,
+            "rotatedHeight": 52
+          },
+          {
+            "name": "sd-yellow",
+            "uuid": "d1a1b10c-a07c-468a-be23-3f99f563b47f",
+            "textureUuid": "1208fb86-d773-4fe9-b2b2-a82f27c1913b",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_31.png",
+            "trim": {
+              "x": 733,
+              "y": 391,
+              "width": 89,
+              "height": 30,
+              "rotatedWidth": 30,
+              "rotatedHeight": 89
+            },
+            "rawWidth": 100,
+            "rawHeight": 30,
+            "width": 95,
+            "height": 36,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/12/1208fb86-d773-4fe9-b2b2-a82f27c1913b.png",
+            "x": 730,
+            "y": 388,
+            "rotated": true,
+            "rotatedWidth": 36,
+            "rotatedHeight": 95
+          },
+          {
+            "name": "x-blue",
+            "uuid": "bd2254e4-be59-44cb-bd5e-b186fb8b9e4b",
+            "textureUuid": "ef447d9d-36cd-4b4e-b4a8-ced67d88c5d6",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_24.png",
+            "trim": {
+              "x": 403,
+              "y": 431,
+              "width": 324,
+              "height": 46,
+              "rotatedWidth": 324,
+              "rotatedHeight": 46
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 330,
+            "height": 52,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/ef/ef447d9d-36cd-4b4e-b4a8-ced67d88c5d6.png",
+            "x": 400,
+            "y": 428,
+            "rotatedWidth": 330,
+            "rotatedHeight": 52
+          },
+          {
+            "name": "common_result_ui_title_sl",
+            "uuid": "cd5be7c3-79ce-4f98-92e0-089f5cdf167e",
+            "textureUuid": "2105cbfd-9ab1-41eb-9e6a-ef4d671bff14",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_29.png",
+            "trim": {
+              "x": 3,
+              "y": 455,
+              "width": 386,
+              "height": 218,
+              "rotatedWidth": 386,
+              "rotatedHeight": 218
+            },
+            "rawWidth": 420,
+            "rawHeight": 242,
+            "width": 392,
+            "height": 224,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/21/2105cbfd-9ab1-41eb-9e6a-ef4d671bff14.png",
+            "x": 0,
+            "y": 452,
+            "rotatedWidth": 392,
+            "rotatedHeight": 224
+          },
+          {
+            "name": "o-red",
+            "uuid": "ce347ae1-f607-4488-94bf-32970205faba",
+            "textureUuid": "18142832-cfec-4ac8-9371-014626c3b153",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_30.png",
+            "trim": {
+              "x": 395,
+              "y": 483,
+              "width": 324,
+              "height": 46,
+              "rotatedWidth": 324,
+              "rotatedHeight": 46
+            },
+            "rawWidth": 326,
+            "rawHeight": 48,
+            "width": 330,
+            "height": 52,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/18/18142832-cfec-4ac8-9371-014626c3b153.png",
+            "x": 392,
+            "y": 480,
+            "rotatedWidth": 330,
+            "rotatedHeight": 52
+          },
+          {
+            "name": "dz-yellow",
+            "uuid": "ca7d7116-827d-4e99-8359-6b13c70d2fc1",
+            "textureUuid": "72d3a650-7785-420b-bee5-aa1a001539f0",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_27.png",
+            "trim": {
+              "x": 3,
+              "y": 679,
+              "width": 164,
+              "height": 126,
+              "rotatedWidth": 126,
+              "rotatedHeight": 164
+            },
+            "rawWidth": 164,
+            "rawHeight": 138,
+            "width": 170,
+            "height": 132,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/72/72d3a650-7785-420b-bee5-aa1a001539f0.png",
+            "x": 0,
+            "y": 676,
+            "rotated": true,
+            "rotatedWidth": 132,
+            "rotatedHeight": 170
+          },
+          {
+            "name": "dz-green",
+            "uuid": "dd74f611-ae4e-43d6-b9a1-0fccd525161e",
+            "textureUuid": "84dbdae9-2d43-4055-bd5d-e39e2f5ec568",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_35.png",
+            "trim": {
+              "x": 3,
+              "y": 849,
+              "width": 164,
+              "height": 126,
+              "rotatedWidth": 126,
+              "rotatedHeight": 164
+            },
+            "rawWidth": 164,
+            "rawHeight": 138,
+            "width": 170,
+            "height": 132,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/84/84dbdae9-2d43-4055-bd5d-e39e2f5ec568.png",
+            "x": 0,
+            "y": 846,
+            "rotated": true,
+            "rotatedWidth": 132,
+            "rotatedHeight": 170
+          },
+          {
+            "name": "dz-blue",
+            "uuid": "e7f62ab5-2c4d-4153-940c-ff6cad8c38f0",
+            "textureUuid": "68e2fee9-c39f-4554-9cb2-01f4b1c32313",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_36.png",
+            "trim": {
+              "x": 135,
+              "y": 679,
+              "width": 164,
+              "height": 126,
+              "rotatedWidth": 126,
+              "rotatedHeight": 164
+            },
+            "rawWidth": 164,
+            "rawHeight": 138,
+            "width": 170,
+            "height": 132,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/68/68e2fee9-c39f-4554-9cb2-01f4b1c32313.png",
+            "x": 132,
+            "y": 676,
+            "rotated": true,
+            "rotatedWidth": 132,
+            "rotatedHeight": 170
+          },
+          {
+            "name": "dz-orange",
+            "uuid": "f246fb22-13b9-496f-9efe-9ffcf7038c9a",
+            "textureUuid": "1e12de1c-8038-4919-9c59-0260741623f3",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_37.png",
+            "trim": {
+              "x": 135,
+              "y": 849,
+              "width": 163,
+              "height": 135,
+              "rotatedWidth": 135,
+              "rotatedHeight": 163
+            },
+            "rawWidth": 164,
+            "rawHeight": 138,
+            "width": 169,
+            "height": 141,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/1e/1e12de1c-8038-4919-9c59-0260741623f3.png",
+            "x": 132,
+            "y": 846,
+            "rotated": true,
+            "rotatedWidth": 141,
+            "rotatedHeight": 169
+          },
+          {
+            "name": "dz-red",
+            "uuid": "7f183679-b971-4347-bec2-ed9ebeee97b0",
+            "textureUuid": "b946ef94-b0cc-4740-9940-993c949390e0",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_18.png",
+            "trim": {
+              "x": 267,
+              "y": 679,
+              "width": 162,
+              "height": 135,
+              "rotatedWidth": 135,
+              "rotatedHeight": 162
+            },
+            "rawWidth": 164,
+            "rawHeight": 138,
+            "width": 168,
+            "height": 141,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/b9/b946ef94-b0cc-4740-9940-993c949390e0.png",
+            "x": 264,
+            "y": 676,
+            "rotated": true,
+            "rotatedWidth": 141,
+            "rotatedHeight": 168
+          },
+          {
+            "name": "ho-orange",
+            "uuid": "05b255de-19b2-4915-afd2-121871abfe96",
+            "textureUuid": "3b817e7d-b858-4c39-82b1-a98525d5ed0d",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_4.png",
+            "trim": {
+              "x": 395,
+              "y": 535,
+              "width": 117,
+              "height": 117,
+              "rotatedWidth": 117,
+              "rotatedHeight": 117
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 123,
+            "height": 123,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/3b/3b817e7d-b858-4c39-82b1-a98525d5ed0d.png",
+            "x": 392,
+            "y": 532,
+            "rotatedWidth": 123,
+            "rotatedHeight": 123
+          },
+          {
+            "name": "ho-blue",
+            "uuid": "57e0dda4-d0b5-4b5e-a5ad-410b22250035",
+            "textureUuid": "4a3c41ba-559f-4c3b-b60a-64edc13f964b",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_12.png",
+            "trim": {
+              "x": 276,
+              "y": 847,
+              "width": 117,
+              "height": 117,
+              "rotatedWidth": 117,
+              "rotatedHeight": 117
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 123,
+            "height": 123,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/4a/4a3c41ba-559f-4c3b-b60a-64edc13f964b.png",
+            "x": 273,
+            "y": 844,
+            "rotatedWidth": 123,
+            "rotatedHeight": 123
+          },
+          {
+            "name": "ho-red",
+            "uuid": "684520f8-379d-492e-9ccc-e89e3dee7762",
+            "textureUuid": "b8f883c6-bf9b-413b-94a6-a4eecc221d14",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_16.png",
+            "trim": {
+              "x": 399,
+              "y": 847,
+              "width": 117,
+              "height": 117,
+              "rotatedWidth": 117,
+              "rotatedHeight": 117
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 123,
+            "height": 123,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/b8/b8f883c6-bf9b-413b-94a6-a4eecc221d14.png",
+            "x": 396,
+            "y": 844,
+            "rotatedWidth": 123,
+            "rotatedHeight": 123
+          },
+          {
+            "name": "ho-yellow",
+            "uuid": "8ebf1417-ffc4-474d-b0b0-41b4407ca72e",
+            "textureUuid": "a5dde341-be9b-43b6-a223-d18bec03d8f8",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_19.png",
+            "trim": {
+              "x": 408,
+              "y": 658,
+              "width": 117,
+              "height": 117,
+              "rotatedWidth": 117,
+              "rotatedHeight": 117
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 123,
+            "height": 123,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/a5/a5dde341-be9b-43b6-a223-d18bec03d8f8.png",
+            "x": 405,
+            "y": 655,
+            "rotatedWidth": 123,
+            "rotatedHeight": 123
+          },
+          {
+            "name": "ho-green",
+            "uuid": "c5171e7d-f4fd-455f-834f-01297ce55e9e",
+            "textureUuid": "00b8f6aa-0907-4e08-b7fd-d32356c07a74",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_25.png",
+            "trim": {
+              "x": 518,
+              "y": 535,
+              "width": 117,
+              "height": 117,
+              "rotatedWidth": 117,
+              "rotatedHeight": 117
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 123,
+            "height": 123,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/00/00b8f6aa-0907-4e08-b7fd-d32356c07a74.png",
+            "x": 515,
+            "y": 532,
+            "rotatedWidth": 123,
+            "rotatedHeight": 123
+          },
+          {
+            "name": "hx-blue",
+            "uuid": "04da8ab6-3aa7-468f-b17c-98e8cb51f755",
+            "textureUuid": "d623f7db-d781-4ed5-adf8-f1d73063c75b",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_3.png",
+            "trim": {
+              "x": 641,
+              "y": 535,
+              "width": 104,
+              "height": 105,
+              "rotatedWidth": 105,
+              "rotatedHeight": 104
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 110,
+            "height": 111,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/d6/d623f7db-d781-4ed5-adf8-f1d73063c75b.png",
+            "x": 638,
+            "y": 532,
+            "rotated": true,
+            "rotatedWidth": 111,
+            "rotatedHeight": 110
+          },
+          {
+            "name": "hx-orange",
+            "uuid": "153cf843-3948-4acd-a65c-096b10bd5968",
+            "textureUuid": "5ed56103-c9bc-40ec-9c65-6e853e58ccf3",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_6.png",
+            "trim": {
+              "x": 641,
+              "y": 645,
+              "width": 104,
+              "height": 105,
+              "rotatedWidth": 105,
+              "rotatedHeight": 104
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 110,
+            "height": 111,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/5e/5ed56103-c9bc-40ec-9c65-6e853e58ccf3.png",
+            "x": 638,
+            "y": 642,
+            "rotated": true,
+            "rotatedWidth": 111,
+            "rotatedHeight": 110
+          },
+          {
+            "name": "hx-green",
+            "uuid": "a0b8521d-d26c-4eda-9d45-ffddaa7e3ef0",
+            "textureUuid": "e21eee7b-523e-401a-a4ea-de83f544d47f",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_20.png",
+            "trim": {
+              "x": 531,
+              "y": 658,
+              "width": 104,
+              "height": 105,
+              "rotatedWidth": 104,
+              "rotatedHeight": 105
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 110,
+            "height": 111,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/e2/e21eee7b-523e-401a-a4ea-de83f544d47f.png",
+            "x": 528,
+            "y": 655,
+            "rotatedWidth": 110,
+            "rotatedHeight": 111
+          },
+          {
+            "name": "hx-red",
+            "uuid": "d611b734-a417-4cb2-a9db-ee57f5038d96",
+            "textureUuid": "9fe4b155-3d15-4b90-b418-a74341508fc2",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_33.png",
+            "trim": {
+              "x": 641,
+              "y": 755,
+              "width": 104,
+              "height": 105,
+              "rotatedWidth": 105,
+              "rotatedHeight": 104
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 110,
+            "height": 111,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/9f/9fe4b155-3d15-4b90-b418-a74341508fc2.png",
+            "x": 638,
+            "y": 752,
+            "rotated": true,
+            "rotatedWidth": 111,
+            "rotatedHeight": 110
+          },
+          {
+            "name": "hx-yellow",
+            "uuid": "dd167370-1bbf-4e1c-b57d-5834eb8c9fb8",
+            "textureUuid": "8e0f2f39-b5eb-4dd2-825b-7c028c7f2e5a",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_34.png",
+            "trim": {
+              "x": 531,
+              "y": 769,
+              "width": 104,
+              "height": 105,
+              "rotatedWidth": 104,
+              "rotatedHeight": 105
+            },
+            "rawWidth": 136,
+            "rawHeight": 136,
+            "width": 110,
+            "height": 111,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/8e/8e0f2f39-b5eb-4dd2-825b-7c028c7f2e5a.png",
+            "x": 528,
+            "y": 766,
+            "rotatedWidth": 110,
+            "rotatedHeight": 111
+          },
+          {
+            "name": "k-blue",
+            "uuid": "01af4bda-c6b0-46d4-831d-efb7d33d38a9",
+            "textureUuid": "70525d02-a55f-4942-a547-6c60116106e2",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_1.png",
+            "trim": {
+              "x": 641,
+              "y": 865,
+              "width": 62,
+              "height": 62,
+              "rotatedWidth": 62,
+              "rotatedHeight": 62
+            },
+            "rawWidth": 62,
+            "rawHeight": 62,
+            "width": 68,
+            "height": 68,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/70/70525d02-a55f-4942-a547-6c60116106e2.png",
+            "x": 638,
+            "y": 862,
+            "rotatedWidth": 68,
+            "rotatedHeight": 68
+          },
+          {
+            "name": "k-yellow",
+            "uuid": "1de7201c-3140-43f9-9d2b-3ed55705e9da",
+            "textureUuid": "a2712fa7-8e6a-4aeb-8d08-d56642f30a59",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_7.png",
+            "trim": {
+              "x": 709,
+              "y": 865,
+              "width": 62,
+              "height": 62,
+              "rotatedWidth": 62,
+              "rotatedHeight": 62
+            },
+            "rawWidth": 62,
+            "rawHeight": 62,
+            "width": 68,
+            "height": 68,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/a2/a2712fa7-8e6a-4aeb-8d08-d56642f30a59.png",
+            "x": 706,
+            "y": 862,
+            "rotatedWidth": 68,
+            "rotatedHeight": 68
+          },
+          {
+            "name": "k-green",
+            "uuid": "228944bc-279b-4438-994d-58392109ef5c",
+            "textureUuid": "44c38886-4be6-43ff-a242-682cc86fbbaa",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_8.png",
+            "trim": {
+              "x": 522,
+              "y": 933,
+              "width": 62,
+              "height": 62,
+              "rotatedWidth": 62,
+              "rotatedHeight": 62
+            },
+            "rawWidth": 62,
+            "rawHeight": 62,
+            "width": 68,
+            "height": 68,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/44/44c38886-4be6-43ff-a242-682cc86fbbaa.png",
+            "x": 519,
+            "y": 930,
+            "rotatedWidth": 68,
+            "rotatedHeight": 68
+          },
+          {
+            "name": "k-red",
+            "uuid": "47f86087-064c-4966-9e25-69fe3d65aedc",
+            "textureUuid": "6e2e8872-4058-4167-979b-05b3cc4e3324",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180422_image_11.png",
+            "trim": {
+              "x": 590,
+              "y": 933,
+              "width": 62,
+              "height": 62,
+              "rotatedWidth": 62,
+              "rotatedHeight": 62
+            },
+            "rawWidth": 62,
+            "rawHeight": 62,
+            "width": 68,
+            "height": 68,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/6e/6e2e8872-4058-4167-979b-05b3cc4e3324.png",
+            "x": 587,
+            "y": 930,
+            "rotatedWidth": 68,
+            "rotatedHeight": 68
+          },
+          {
+            "name": "k-orange",
+            "uuid": "cc09b285-b342-4667-8e1d-19aa581ac46b",
+            "textureUuid": "fc264847-f327-438e-bf56-c436429140b1",
+            "path": "D:\\work\\cocos\\fivegame\\temp\\trimImages\\spritesheet_js_1753945180423_image_28.png",
+            "trim": {
+              "x": 658,
+              "y": 933,
+              "width": 62,
+              "height": 62,
+              "rotatedWidth": 62,
+              "rotatedHeight": 62
+            },
+            "rawWidth": 62,
+            "rawHeight": 62,
+            "width": 68,
+            "height": 68,
+            "originalPath": "D:/work/cocos/fivegame/library/imports/fc/fc264847-f327-438e-bf56-c436429140b1.png",
+            "x": 655,
+            "y": 930,
+            "rotatedWidth": 68,
+            "rotatedHeight": 68
+          }
+        ],
+        "width": 774,
+        "height": 1016,
+        "name": "res-1",
+        "imagePath": "D:\\work\\cocos\\fivegame\\temp\\TexturePacker\\build\\native\\assets\\resources\\images\\res.pac\\res-1.png",
+        "compressd": {
+          "suffix": [
+            ".png"
+          ],
+          "imagePathNoExt": "D:\\work\\cocos\\fivegame\\temp\\TexturePacker\\build\\native\\assets\\resources\\images\\res.pac\\compressed\\res-1"
+        }
+      }
+    ],
+    "unpackedTextures": []
+  }
+}

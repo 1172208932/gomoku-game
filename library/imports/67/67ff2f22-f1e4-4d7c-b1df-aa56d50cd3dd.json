@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "o-blue",
+    "texture": "310faa29-c30c-4053-b46f-903f4b8d6312",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      326,
+      48
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      326,
+      48
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

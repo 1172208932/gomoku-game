@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ho-orange",
+    "texture": "3b817e7d-b858-4c39-82b1-a98525d5ed0d",
+    "atlas": "",
+    "rect": [
+      9,
+      9,
+      117,
+      117
+    ],
+    "offset": [
+      -0.5,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

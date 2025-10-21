@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "o-orange",
+    "texture": "e6576e67-87f1-431a-af8a-fef34d9070ad",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      326,
+      48
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      326,
+      48
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cencel",
+    "texture": "977c70e9-e7ee-45cb-8779-f2ea5497b853",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      250,
+      85
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      250,
+      85
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

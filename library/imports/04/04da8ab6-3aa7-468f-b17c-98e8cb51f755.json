@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hx-blue",
+    "texture": "d623f7db-d781-4ed5-adf8-f1d73063c75b",
+    "atlas": "",
+    "rect": [
+      16,
+      15,
+      104,
+      105
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      136,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+
+line.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+addline
+  rotate: false
+  xy: 1, 34
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+linea
+  rotate: false
+  xy: 130, 152
+  size: 56, 10
+  orig: 56, 10
+  offset: 0, 0
+  index: -1
+lineb
+  rotate: false
+  xy: 1, 1
+  size: 78, 32
+  orig: 78, 32
+  offset: 0, 0
+  index: -1
